@@ -9,5 +9,9 @@
   },
   "devDependencies": {
     "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "recharts": "^3.6.0"
   }
 }
